@@ -1,0 +1,142 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colors */
+:root {
+    --bg-gradient-top: #EAF2FF;
+    --bg-gradient-bottom: #FFE6F0;
+    --primary: #0A1A44;     /* dark blue */
+    --accent: #FF6B6B;      /* coral */
+    --text-main: #1F2933;   /* dark gray-blue */
+    --card-bg: #FFFFFF;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-main);
+    background: linear-gradient(to bottom right, var(--bg-gradient-top), var(--bg-gradient-bottom));
+}
+
+/* Layout container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero / Header */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--card-bg);
+    border-bottom: 4px solid var(--accent);
+}
+
+.hero-title {
+    font-size: 36px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Sections */
+.section {
+    background-color: var(--card-bg);
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 10px;
+    border-left: 5px solid var(--accent);
+    padding-left: 10px;
+}
+
+/* Lists */
+.list {
+    margin-top: 10px;
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+/* Project cards */
+.card {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent);
+    background-color: #FFF9FB;
+}
+
+.card-title {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+/* Buttons & Links */
+.btn-primary {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Contact form */
+.contact-form {
+    margin-top: 15px;
+}
+
+.form-title {
+    font-size: 18px;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #CBD2D9;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    font-size: 12px;
+    padding: 15px 0;
+    margin-top: 20px;
+    color: #585858;
+}
